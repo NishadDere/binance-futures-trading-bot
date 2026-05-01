@@ -1,0 +1,35 @@
+2025-07-15 10:12:03 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com timeout=10s
+2025-07-15 10:12:03 | INFO     | bot.orders | Placing order ► symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2025-07-15 10:12:03 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1752573123412}
+2025-07-15 10:12:03 | DEBUG    | bot.client | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order  status=200 body={"orderId":4751820193,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_zPqJ3xC7mK1yLvN9dWqA","price":"0","avgPrice":"64823.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"64.82350","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1752573123598}
+2025-07-15 10:12:03 | INFO     | bot.orders | Order response ◄ orderId=4751820193 status=FILLED executedQty=0.001 avgPrice=64823.50
+2025-07-15 10:14:47 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com timeout=10s
+2025-07-15 10:14:47 | INFO     | bot.orders | Placing order ► symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=67000
+2025-07-15 10:14:47 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '67000', 'timeInForce': 'GTC', 'timestamp': 1752573287901}
+2025-07-15 10:14:48 | DEBUG    | bot.client | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order  status=200 body={"orderId":4751820274,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_kRt8mPqN2xLvA7dWzB","price":"67000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1752573288054}
+2025-07-15 10:14:48 | INFO     | bot.orders | Order response ◄ orderId=4751820274 status=NEW executedQty=0 avgPrice=0
+2025-07-15 10:17:02 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com timeout=10s
+2025-07-15 10:17:02 | INFO     | bot.orders | Placing order ► symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=63000
+2025-07-15 10:17:02 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '63000', 'timestamp': 1752573422187}
+2025-07-15 10:17:03 | DEBUG    | bot.client | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order  status=200 body={"orderId":4751820351,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_nMvJ5xBq9wLpA3dZyC","price":"0","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"63000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1752573423021}
+2025-07-15 10:17:03 | INFO     | bot.orders | Order response ◄ orderId=4751820351 status=NEW executedQty=0 avgPrice=N/A
+2025-07-15 10:19:31 | ERROR    | bot.client | API error code=-2019 msg=Margin is insufficient.
+2025-07-15 10:19:31 | ERROR    | cli | Binance API error: code=-2019 msg=Margin is insufficient.
+2025-07-15 10:21:15 | ERROR    | bot.validators | Validation error triggered
+2025-07-15 10:21:15 | ERROR    | cli | Validation error — Side 'BUUY' is invalid. Choose from: BUY, SELL.
+2026-05-01 21:31:21 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com timeout=10s
+2026-05-01 21:31:21 | INFO     | bot.orders | Placing order ► symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-05-01 21:31:21 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1777651281195}
+2026-05-01 21:31:21 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01 21:31:22 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 200 None
+2026-05-01 21:31:22 | DEBUG    | bot.client | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order  status=200 body={"orderId":13096949373,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"6vxyiwZKnG1lFLbZe6IIIy","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-05-01 21:31:22 | INFO     | bot.orders | Order response ◄ orderId=13096949373 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-05-01 21:31:46 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com timeout=10s
+2026-05-01 21:31:46 | INFO     | bot.orders | Placing order ► symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=85000
+2026-05-01 21:31:46 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '85000', 'timeInForce': 'GTC', 'timestamp': 1777651306106}
+2026-05-01 21:31:46 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01 21:31:47 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 200 None
+2026-05-01 21:31:47 | DEBUG    | bot.client | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order  status=200 body={"orderId":13096950481,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"TMCTmu07w3vs3J9yuHF7B0","price":"85000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-05-01 21:31:47 | INFO     | bot.orders | Order response ◄ orderId=13096950481 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-05-01 21:31:59 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com timeout=10s
+2026-05-01 21:31:59 | ERROR    | __main__ | Validation error: Price is required for STOP_MARKET orders.
